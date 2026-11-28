@@ -23,12 +23,14 @@ AI 改完代码就说「已完成」，但实际情况常常是：
 
 收尾强制四项汇报：改了什么 / 怎么验证的 / 同步了哪些文件与平台 / 提交号与推送状态。
 
+工作流之外还有三条硬原则，写在 `SKILL.md` 开头：不许只做第一步就汇报、不许给假状态、不许无声跳过。
+
 ## 安装
 
 ### 方式一：脚本（推荐）
 
 ```bash
-git clone https://github.com/<your-name>/auto-sync-push.git
+git clone https://github.com/lzitong01-wq/auto-sync-push.git
 cd auto-sync-push
 python scripts/install.py            # 同步到全部三个平台
 python scripts/install.py --dry-run  # 预演，不写盘
