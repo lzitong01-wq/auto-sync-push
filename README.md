@@ -55,7 +55,8 @@ python scripts/install.py --platform workbuddy   # 只装一个平台
 auto-sync-push/
 ├── SKILL.md                 # 技能主文件（三步流程 + 汇报格式 + 触发条件）
 ├── references/
-│   └── standards.md         # 四套外部规范 + 四类文件对照表 + 自检清单 + 排障手册
+│   ├── standards.md         # 四套外部规范 + 四类文件对照表 + 自检清单 + 排障手册
+│   └── examples.md          # 三类真实交付样板（含「未上传」的正确写法）
 ├── scripts/
 │   └── install.py           # 同步到本机各平台（含 md5 校验、--dry-run）
 ├── README.md
